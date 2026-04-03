@@ -1,0 +1,4 @@
+# Generated at install time (don't commit user-specific files)
+clip-daemon.ps1
+uninstall.ps1
+config.json
