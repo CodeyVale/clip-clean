@@ -25,13 +25,13 @@ ceiling.
 ### One-liner (remote)
 
 ```powershell
-irm https://raw.githubusercontent.com/YOUR_USER/clip-clean/main/install.ps1 | iex
+irm https://raw.githubusercontent.com/CodeyVale/clip-clean/main/install.ps1 | iex
 ```
 
 ### Local
 
 ```powershell
-git clone https://github.com/YOUR_USER/clip-clean.git
+git clone https://github.com/CodeyVale/clip-clean.git
 cd clip-clean
 .\install.bat
 ```
